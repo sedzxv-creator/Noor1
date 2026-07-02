@@ -1,0 +1,37 @@
+{
+  "name": "dikhr",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "lint": "expo lint"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.0.4",
+    "@react-native-async-storage/async-storage": "1.23.1",
+    "expo": "^57.0.0",
+    "expo-constants": "*",
+    "expo-font": "*",
+    "expo-haptics": "*",
+    "expo-linking": "*",
+    "expo-location": "*",
+    "expo-notifications": "*",
+    "expo-router": "*",
+    "expo-sensors": "*",
+    "expo-splash-screen": "*",
+    "expo-status-bar": "*",
+    "react": "19.2.0",
+    "react-native": "0.86.0",
+    "react-native-safe-area-context": "*",
+    "react-native-screens": "*"
+  },
+  "devDependencies": {
+    "@types/react": "*",
+    "typescript": "*"
+  }
+}
